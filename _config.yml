@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Jihoon Choi"
-description              : "Ph.D. student"
+description              : ""
 repository               : "jhChoi1997/jhchoi1997.github.io"
 google_scholar_stats_use_cdn : false
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Jihoon Choi"
   avatar           : "images/pic.png"
-  bio              : "KAIST"
+  bio              : "Ph.D. student at KAIST"
   location         : "Daejeon, Korea"
   employer         :
   pubmed           : 

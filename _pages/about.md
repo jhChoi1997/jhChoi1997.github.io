@@ -17,17 +17,13 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. student in Smart Sound Lab in KAIST.
-My research interest includes anomalous sound detection, self-supervised learning, and audio signal processing.
-I was a Research Scientist Intern at Meta Reality Labs. 
+I am a Ph.D. student in Smart Sound Lab at KAIST, advised by Prof. Jung-Woo Choi. 
+
+I received my B.S. in Mechanical Engineering and Electrical Engineering (double major) from KAIST, and my M.S. in Electrical Engineering from KAIST. I will receive my Ph.D. in Electrical Engineering from KAIST in February 2027. 
+During my Ph.D., I was a Research Scientist Intern at Meta Reality Labs. 
+
+My research interest includes anomalous sound detection, self-supervised learning, and audio signal processing. I am always open to collaborations, please feel free to reach out!
 <!-- I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
-
-
-# 🔬 Research Interests
-- Anomalous Sound Detection
-- Self-Supervised Learning
-- Audio Signal Processing
-
 
 
 # 🔥 News
