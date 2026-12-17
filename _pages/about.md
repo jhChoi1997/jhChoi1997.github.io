@@ -35,11 +35,11 @@ I was a Research Scientist Intern at Meta Reality Labs.
 <table class="news-table">
   <tr>
     <th>Dec 2026</th>
-    <td markdown="span">🎉 Successfully defended my Ph.D.!</td>
+    <td markdown="span"> Successfully defended my Ph.D.!</td>
   </tr>
   <tr>
     <th>Sep 2026</th>
-    <td markdown="span">🎉 One paper submitted to ICASSP 2027</td>
+    <td markdown="span"> One paper submitted to ICASSP 2027</td>
   </tr>
 </table>
 
