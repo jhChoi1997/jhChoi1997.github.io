@@ -6,23 +6,28 @@ main:
   - title: "News"
     url: "/#-news"
 
-  - title: "Educations"
-    url: "/#-educations"
+  - title: "Education"
+    url: "/#-education"
+
+  - title: "Experience"
+    url: "/#-experience"
 
   - title: "Publications"
     url: "/#-publications"
 
-  - title: "Publications"
-    url: "/#-publications"
+  - title: "Projects"
+    url: "/#-projects"
 
+  - title: "Awards"
+    url: "/#-awards"
 
-  - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
+  - title: "Activities"
+    url: "/#-activities"
 
+  - title: "Teaching"
+    url: "/#-teaching"
 
-
-  - title: "Invited Talks"
-    url: "/#-invited-talks"
-
-  - title: "Internships"
-    url: "/#-internships"
+  # Skills is shown at the bottom of the page without a menu tab.
+  # Uncomment to add it to the menu.
+  # - title: "Skills"
+  #   url: "/#-skills"

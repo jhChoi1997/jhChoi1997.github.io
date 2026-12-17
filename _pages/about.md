@@ -24,15 +24,30 @@ I was a Research Scientist Intern at Meta Reality Labs.
 
 
 # 🔥 News
-- *2024.10*: &nbsp;🎉 
+- *2026.12*: &nbsp;🎉 Successfully defended my Ph.D.!
+- *2026.09*: &nbsp;🎉 One paper submitted to ICASSP 2027
 
 
 
-# 📖 Educations
-- *2022.03 - 2027.02*: Ph.D. in Electrical Engineering
-- *2020.03 - 2022.02*: M.S. in Electrical Engineering (KAIST)
-- *2025.03 - 2020.02*: B.S. in Mechanical Engineering and Electrical Engineering (double major)
+# 📖 Education
+- *2022.03 - 2027.02*: Ph.D. in KAIST
 
+Electrical Engineering
+
+- *2020.03 - 2022.02*: M.S. in KAIST
+
+Electrical Engineering
+
+- *2025.03 - 2020.02*: B.S. in KAIST
+
+Mechanical Engineering and Electrical Engineering (Double Major)
+
+
+
+# 💼 Experience
+- *2024.09 - 2024.12*, Research Scientist Intern at Meta Reality Labs, WA, Unites State.
+- *2018.07 - 2018.08*, Research Intern at SK Innovation, Ulsan, Korea.
+<!-- - *2018.07 - 2018.08*, [Lorem](https://github.com/), China. -->
 
 
 
@@ -92,27 +107,34 @@ Multi-task learning for acoustic anomaly detection of machine sounds
 
 
 
-
-
-
-
-
-
+# 🚀 Projects
+<!-- Template example (hidden):
 [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-</div>
-</div>
-
+- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
 - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
-
-# 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+-->
 
 
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
 
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+# 🏆 Awards
+<!-- - *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. -->
+
+
+
+# 🧿 Activities
+<!-- - *2025*, Reviewer, ICASSP -->
+
+
+
+# 📚 Teaching
+<!-- - *2023 Spring*, Teaching Assistant, EE000 Course Name, KAIST -->
+
+
+
+# 🛠 Skills
+<!-- - **Programming**: Python, PyTorch, MATLAB -->
+
+
+<!-- # 💬 Invited Talks -->
+<!-- - *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
+<!-- - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
