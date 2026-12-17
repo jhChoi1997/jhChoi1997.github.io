@@ -17,15 +17,31 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. student in KAIST.
+I am a Ph.D. student in Smart Sound Lab in KAIST.
 My research interest includes anomalous sound detection, self-supervised learning, and audio signal processing.
 I was a Research Scientist Intern at Meta Reality Labs. 
 <!-- I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
 
+# 🔬 Research Interests
+- Anomalous Sound Detection
+- Self-Supervised Learning
+- Audio Signal Processing
+
+
+
 # 🔥 News
-- *2026.12*: &nbsp;🎉 Successfully defended my Ph.D.!
-- *2026.09*: &nbsp;🎉 One paper submitted to ICASSP 2027
+<!-- To add news: copy one <tr> ... </tr> block. Markdown (links, **bold**) works inside <td markdown="span">. -->
+<table class="news-table">
+  <tr>
+    <th>Dec 2026</th>
+    <td markdown="span">🎉 Successfully defended my Ph.D.!</td>
+  </tr>
+  <tr>
+    <th>Sep 2026</th>
+    <td markdown="span">🎉 One paper submitted to ICASSP 2027</td>
+  </tr>
+</table>
 
 
 
@@ -38,14 +54,14 @@ Electrical Engineering
 
 Electrical Engineering
 
-- *2025.03 - 2020.02*: B.S. in KAIST
+- *2015.03 - 2020.02*: B.S. in KAIST
 
 Mechanical Engineering and Electrical Engineering (Double Major)
 
 
 
 # 💼 Experience
-- *2024.09 - 2024.12*, Research Scientist Intern at Meta Reality Labs, WA, Unites States
+- *2024.09 - 2024.12*, Research Scientist Intern at Meta Reality Labs, WA, United States
 - *2018.07 - 2018.08*, Research Intern at SK Innovation, Ulsan, Korea
 <!-- - *2018.07 - 2018.08*, [Lorem](https://github.com/), China. -->
 

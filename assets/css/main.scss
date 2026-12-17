@@ -107,3 +107,21 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+// News: date column + text column, no borders (like "Mar 2026 | text")
+.news-table {
+    font-size: 1em;
+    margin-bottom: 0.5em;
+
+    th, td {
+        border: none;
+        padding: 0.3em 0.5em 0.3em 0;
+        vertical-align: top;
+    }
+
+    th {
+        width: 20%;
+        white-space: nowrap;
+        font-weight: bold;
+    }
+}
