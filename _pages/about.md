@@ -75,9 +75,10 @@ My research interest includes anomalous sound detection, self-supervised learnin
     <div class="edu-logo"><img src="images/KAIST_logo.png" alt="KAIST"></div>
     <div class="edu-body">
       <div class="edu-head">
-        <span class="edu-degree">B.S. in Mechanical Engineering and Electrical Engineering</span>
+        <span class="edu-degree">B.S. in Mechanical Engineering</span>
         <span class="edu-date">Mar 2015 – Feb 2020</span>
       </div>
+      <div class="edu-degree">B.S. in Electrical Engineering</div>
       <div class="edu-school">KAIST, Daejeon, Korea</div>
       <div class="edu-detail" markdown="span">Double Major</div>
     </div>
@@ -88,9 +89,36 @@ My research interest includes anomalous sound detection, self-supervised learnin
 
 
 # 💼 Experience
-- *2024.09 - 2024.12*, Research Scientist Intern at Meta Reality Labs, WA, United States
-- *2018.07 - 2018.08*, Research Intern at SK Innovation, Ulsan, Korea
-<!-- - *2018.07 - 2018.08*, [Lorem](https://github.com/), China. -->
+<!-- Same layout and styles as Education (.edu-* in main.scss).
+     To add a position: copy one <div class="edu-item"> ... </div> block.
+     Logos: images/meta_animated.gif, images/SK_innovation_logo.jpg -->
+<div class="edu-list">
+
+  <div class="edu-item">
+    <div class="edu-logo"><img src="images/meta_animated.gif" alt="Meta"></div>
+    <div class="edu-body">
+      <div class="edu-head">
+        <span class="edu-degree">Research Scientist Intern</span>
+        <span class="edu-date">Sep 2024 – Dec 2024</span>
+      </div>
+      <div class="edu-school">Meta Reality Labs, WA, United States</div>
+      <!-- <div class="edu-detail" markdown="span">Team / project / mentor</div> -->
+    </div>
+  </div>
+
+  <div class="edu-item">
+    <div class="edu-logo"><img src="images/SK_innovation_logo.jpg" alt="SK Innovation"></div>
+    <div class="edu-body">
+      <div class="edu-head">
+        <span class="edu-degree">Research Intern</span>
+        <span class="edu-date">Jul 2018 – Aug 2018</span>
+      </div>
+      <div class="edu-school">SK Innovation, Ulsan, Korea</div>
+      <!-- <div class="edu-detail" markdown="span">Team / project / mentor</div> -->
+    </div>
+  </div>
+
+</div>
 
 
 
