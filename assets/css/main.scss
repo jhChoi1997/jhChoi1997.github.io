@@ -125,3 +125,63 @@ h1:before, .anchor:before {
         font-weight: bold;
     }
 }
+
+// Education: school logo on the left, degree details on the right
+.edu-list {
+    margin-bottom: 1em;
+}
+
+.edu-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.2em;
+    margin-bottom: 1.4em;
+}
+
+.edu-logo {
+    flex: 0 0 64px;
+    width: 64px;
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+}
+
+.edu-body {
+    flex: 1;
+    min-width: 0;
+    line-height: 1.5;
+}
+
+.edu-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    column-gap: 1em;
+}
+
+.edu-degree {
+    font-weight: bold;
+}
+
+.edu-date {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.edu-school,
+.edu-detail {
+    font-size: 0.9em;
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .edu-logo {
+        flex-basis: 44px;
+        width: 44px;
+    }
+}

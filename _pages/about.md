@@ -42,17 +42,48 @@ My research interest includes anomalous sound detection, self-supervised learnin
 
 
 # 📖 Education
-- *2022.03 - 2027.02*: Ph.D. in KAIST
+<!-- To add a degree: copy one <div class="edu-item"> ... </div> block.
+     Logo: put a square image (e.g. 200x200 PNG) in images/ and set its path in <img src>.
+     Markdown (links, **bold**) works inside lines marked markdown="span". -->
+<div class="edu-list">
 
-Electrical Engineering
+  <div class="edu-item">
+    <div class="edu-logo"><img src="images/logo_kaist.png" alt="KAIST"></div>
+    <div class="edu-body">
+      <div class="edu-head">
+        <span class="edu-degree">Ph.D. in Electrical Engineering</span>
+        <span class="edu-date">Mar 2022 – Feb 2027 (expected)</span>
+      </div>
+      <div class="edu-school">KAIST, Daejeon, Korea</div>
+      <div class="edu-detail" markdown="span">Advisor: Prof. Jung-Woo Choi</div>
+    </div>
+  </div>
 
-- *2020.03 - 2022.02*: M.S. in KAIST
+  <div class="edu-item">
+    <div class="edu-logo"><img src="images/logo_kaist.png" alt="KAIST"></div>
+    <div class="edu-body">
+      <div class="edu-head">
+        <span class="edu-degree">M.S. in Electrical Engineering</span>
+        <span class="edu-date">Mar 2020 – Feb 2022</span>
+      </div>
+      <div class="edu-school">KAIST, Daejeon, Korea</div>
+      <div class="edu-detail" markdown="span">Advisor: Prof. Jung-Woo Choi</div>
+    </div>
+  </div>
 
-Electrical Engineering
+  <div class="edu-item">
+    <div class="edu-logo"><img src="images/logo_kaist.png" alt="KAIST"></div>
+    <div class="edu-body">
+      <div class="edu-head">
+        <span class="edu-degree">B.S. in Mechanical Engineering and Electrical Engineering</span>
+        <span class="edu-date">Mar 2015 – Feb 2020</span>
+      </div>
+      <div class="edu-school">KAIST, Daejeon, Korea</div>
+      <div class="edu-detail" markdown="span">Double Major</div>
+    </div>
+  </div>
 
-- *2015.03 - 2020.02*: B.S. in KAIST
-
-Mechanical Engineering and Electrical Engineering (Double Major)
+</div>
 
 
 
