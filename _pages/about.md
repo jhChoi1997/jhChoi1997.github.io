@@ -45,8 +45,8 @@ Mechanical Engineering and Electrical Engineering (Double Major)
 
 
 # 💼 Experience
-- *2024.09 - 2024.12*, Research Scientist Intern at Meta Reality Labs, WA, Unites State.
-- *2018.07 - 2018.08*, Research Intern at SK Innovation, Ulsan, Korea.
+- *2024.09 - 2024.12*, Research Scientist Intern at Meta Reality Labs, WA, Unites States
+- *2018.07 - 2018.08*, Research Intern at SK Innovation, Ulsan, Korea
 <!-- - *2018.07 - 2018.08*, [Lorem](https://github.com/), China. -->
 
 
