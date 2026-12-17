@@ -186,3 +186,92 @@ h1:before, .anchor:before {
         width: 72px;
     }
 }
+
+
+// Publications: venue badge on the left (same width as the Education logo column),
+// title / authors / venue / link buttons on the right
+.pub-list {
+    margin-bottom: 1em;
+}
+
+.pub-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.2em;
+    margin-bottom: 1.4em;
+}
+
+.pub-badge-col {
+    flex: 0 0 100px;
+    width: 100px;
+    padding-top: 0.2em;
+}
+
+.pub-badge {
+    display: block;
+    text-align: center;
+    padding: 0.25em 0.3em;
+    border-radius: 4px;
+    background-color: #e8eef9;
+    color: #0d47a1;
+    font-size: 0.72em;
+    font-weight: bold;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.pub-body {
+    flex: 1;
+    min-width: 0;
+    line-height: 1.5;
+}
+
+.pub-title {
+    font-weight: bold;
+}
+
+.pub-authors,
+.pub-venue {
+    font-size: 0.9em;
+    color: #555;
+}
+
+.pub-authors strong {
+    color: #222;
+}
+
+.pub-venue {
+    font-style: italic;
+}
+
+.pub-links {
+    margin-top: 0.35em;
+}
+
+// ".pub-links a.pub-btn" outranks the theme's ".page__content a" underline rule
+.pub-links a.pub-btn {
+    display: inline-block;
+    margin-right: 0.35em;
+    padding: 0 0.6em;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 0.75em;
+    line-height: 1.7;
+    color: #444;
+    text-decoration: none;
+
+    &:hover {
+        border-color: #0d47a1;
+        color: #0d47a1;
+        text-decoration: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .pub-badge-col {
+        flex-basis: 72px;
+        width: 72px;
+    }
+}

@@ -122,59 +122,84 @@ My research interest includes anomalous sound detection, self-supervised learnin
 
 
 
-# 📝 Publications 
+# 📝 Publications
+<!-- To add a paper: copy one <div class="pub-item"> ... </div> block (newest first).
+     Badge: short venue name. Put your name in **bold**.
+     Links: uncomment <div class="pub-links">, fill in the URLs, delete buttons you don't need. -->
+<div class="pub-list">
 
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+  <div class="pub-item">
+    <div class="pub-badge-col"><span class="pub-badge">arXiv</span></div>
+    <div class="pub-body">
+      <div class="pub-title">PerMix: Anomalous sound detection by predicting the perturbation ratio of mixed samples</div>
+      <div class="pub-authors" markdown="span">**Jihoon Choi**, Jung-Woo Choi</div>
+      <div class="pub-venue">submitted to ICASSP, 2027</div>
+      <!-- <div class="pub-links">
+        <a class="pub-btn" href="PDF_URL">PDF</a>
+        <a class="pub-btn" href="DOI_URL">DOI</a>
+        <a class="pub-btn" href="CODE_URL">Code</a>
+      </div> -->
+    </div>
+  </div>
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun -->
+  <div class="pub-item">
+    <div class="pub-badge-col"><span class="pub-badge">INTER-NOISE</span></div>
+    <div class="pub-body">
+      <div class="pub-title">Integrating mixup and ArcFace for enhanced anomalous sound detection</div>
+      <div class="pub-authors" markdown="span">**Jihoon Choi**, Jung-Woo Choi</div>
+      <div class="pub-venue">INTER-NOISE, 2024</div>
+      <!-- <div class="pub-links">
+        <a class="pub-btn" href="PDF_URL">PDF</a>
+        <a class="pub-btn" href="DOI_URL">DOI</a>
+        <a class="pub-btn" href="CODE_URL">Code</a>
+      </div> -->
+    </div>
+  </div>
 
+  <div class="pub-item">
+    <div class="pub-badge-col"><span class="pub-badge">INTER-NOISE</span></div>
+    <div class="pub-body">
+      <div class="pub-title">Prediction-segmentation tasks for self-supervision of anomaly detection networks under noisy conditions</div>
+      <div class="pub-authors" markdown="span">**Jihoon Choi**, Gyouk Chu, Jung-Woo Choi</div>
+      <div class="pub-venue">INTER-NOISE, 2023</div>
+      <!-- <div class="pub-links">
+        <a class="pub-btn" href="PDF_URL">PDF</a>
+        <a class="pub-btn" href="DOI_URL">DOI</a>
+        <a class="pub-btn" href="CODE_URL">Code</a>
+      </div> -->
+    </div>
+  </div>
 
+  <div class="pub-item">
+    <div class="pub-badge-col"><span class="pub-badge">MSSP</span></div>
+    <div class="pub-body">
+      <div class="pub-title">Noise-based self-supervised anomaly detection in washing machines using a deep neural network with operational information</div>
+      <div class="pub-authors" markdown="span">Yusun Shul, Wonjun Yi, **Jihoon Choi**, Dong-Soo Kang, Jung-Woo Choi</div>
+      <div class="pub-venue">Mechanical Systems and Signal Processing (MSSP), 2023</div>
+      <!-- <div class="pub-links">
+        <a class="pub-btn" href="PDF_URL">PDF</a>
+        <a class="pub-btn" href="DOI_URL">DOI</a>
+        <a class="pub-btn" href="CODE_URL">Code</a>
+      </div> -->
+    </div>
+  </div>
+
+  <div class="pub-item">
+    <div class="pub-badge-col"><span class="pub-badge">ICA</span></div>
+    <div class="pub-body">
+      <div class="pub-title">Multi-task learning for acoustic anomaly detection of machine sounds</div>
+      <div class="pub-authors" markdown="span">**Jihoon Choi**, Jung-Woo Choi</div>
+      <div class="pub-venue">24th International Congress on Acoustics (ICA), 2022</div>
+      <!-- <div class="pub-links">
+        <a class="pub-btn" href="PDF_URL">PDF</a>
+        <a class="pub-btn" href="DOI_URL">DOI</a>
+        <a class="pub-btn" href="CODE_URL">Code</a>
+      </div> -->
+    </div>
+  </div>
 
 </div>
-</div>
-
-Integrating mixup and ArcFace for enhanced anomalous sound detection
-
-**Jihoon Choi**, Jung-Woo Choi
-
-INTER-NOISE, 2024
-
-
-
-</div>
-</div>
-
-Prediction-segmentation tasks for self-supervision of anomaly detection networks under noisy conditions
-
-**Jihoon Choi**, Gyouk Chu, Jung-Woo Choi
-
-INTER-NOISE, 2023
-
-
-
-
-</div>
-</div>
-
-Noise-based self-supervised anomaly detection in washing machines using a deep neural network with operational information
-
-Yusun Shul, Wonjun Yi, **Jihoon Choi**, Dong-Soo Kang, Jung-Woo Choi
-
-Mechanical Systems and Signal Processing (MSSP), 2023
-
-
-</div>
-</div>
-
-
-Multi-task learning for acoustic anomaly detection of machine sounds
-
-**Jihoon Choi**, Jung-Woo Choi
-
-24th International Congress on Acoustics (ICA), 2022
 
 
 
