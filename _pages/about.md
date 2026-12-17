@@ -125,7 +125,8 @@ My research interest includes anomalous sound detection, self-supervised learnin
 # 📝 Publications
 <!-- To add a paper: copy one <div class="pub-item"> ... </div> block (newest first).
      Badge: short venue name. Put your name in **bold**.
-     Links: uncomment <div class="pub-links">, fill in the URLs, delete buttons you don't need. -->
+     Links: uncomment <div class="pub-links">, fill in the URLs, delete buttons you don't need.
+     Icons go before the label, e.g. <i class="ai ai-arxiv"></i> arXiv, <i class="fas fa-file-pdf"></i> PDF, <i class="fab fa-github"></i> Code. -->
 <div class="pub-list">
 
   <div class="pub-item">
@@ -134,11 +135,10 @@ My research interest includes anomalous sound detection, self-supervised learnin
       <div class="pub-title">PerMix: Anomalous sound detection by predicting the perturbation ratio of mixed samples</div>
       <div class="pub-authors" markdown="span">**Jihoon Choi**, Jung-Woo Choi</div>
       <div class="pub-venue">submitted to ICASSP, 2027</div>
-      <!-- <div class="pub-links">
-        <a class="pub-btn" href="PDF_URL">PDF</a>
-        <a class="pub-btn" href="DOI_URL">DOI</a>
-        <a class="pub-btn" href="CODE_URL">Code</a>
-      </div> -->
+      <div class="pub-links">
+        <a class="pub-btn" href="https://arxiv.org/pdf/2610.31434" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i> arXiv</a>
+        <a class="pub-btn" href="https://github.com/kaistss/PerMix" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+      </div>
     </div>
   </div>
 
