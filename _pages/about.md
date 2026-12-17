@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. student in Smart Sound Lab at KAIST, advised by Prof. Jung-Woo Choi. 
+I am a Ph.D. student in [Smart Sound Lab](https://sound.kaist.ac.kr/) at KAIST, advised by [Prof. Jung-Woo Choi](https://sound.kaist.ac.kr/members/professor). 
 
 I received my B.S. in Mechanical Engineering and Electrical Engineering (double major) from KAIST, and my M.S. in Electrical Engineering from KAIST. I will receive my Ph.D. in Electrical Engineering from KAIST in February 2027. 
 During my Ph.D., I was a Research Scientist Intern at Meta Reality Labs. 
