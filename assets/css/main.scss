@@ -139,8 +139,9 @@ h1:before, .anchor:before {
 }
 
 .edu-logo {
-    flex: 0 0 64px;
-    width: 64px;
+    flex: 0 0 100px; // wide enough for a wordmark logo like KAIST (~3.5:1)
+    width: 100px;
+    padding-top: 0.35em;
 
     img {
         display: block;
@@ -181,7 +182,7 @@ h1:before, .anchor:before {
 
 @media (max-width: 600px) {
     .edu-logo {
-        flex-basis: 44px;
-        width: 44px;
+        flex-basis: 72px;
+        width: 72px;
     }
 }

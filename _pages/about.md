@@ -43,12 +43,12 @@ My research interest includes anomalous sound detection, self-supervised learnin
 
 # 📖 Education
 <!-- To add a degree: copy one <div class="edu-item"> ... </div> block.
-     Logo: put a square image (e.g. 200x200 PNG) in images/ and set its path in <img src>.
+     Logo: put the image in images/ and set its path in <img src>. It is scaled to the logo column width (.edu-logo in main.scss).
      Markdown (links, **bold**) works inside lines marked markdown="span". -->
 <div class="edu-list">
 
   <div class="edu-item">
-    <div class="edu-logo"><img src="images/logo_kaist.png" alt="KAIST"></div>
+    <div class="edu-logo"><img src="images/KAIST_logo.png" alt="KAIST"></div>
     <div class="edu-body">
       <div class="edu-head">
         <span class="edu-degree">Ph.D. in Electrical Engineering</span>
@@ -60,7 +60,7 @@ My research interest includes anomalous sound detection, self-supervised learnin
   </div>
 
   <div class="edu-item">
-    <div class="edu-logo"><img src="images/logo_kaist.png" alt="KAIST"></div>
+    <div class="edu-logo"><img src="images/KAIST_logo.png" alt="KAIST"></div>
     <div class="edu-body">
       <div class="edu-head">
         <span class="edu-degree">M.S. in Electrical Engineering</span>
@@ -72,7 +72,7 @@ My research interest includes anomalous sound detection, self-supervised learnin
   </div>
 
   <div class="edu-item">
-    <div class="edu-logo"><img src="images/logo_kaist.png" alt="KAIST"></div>
+    <div class="edu-logo"><img src="images/KAIST_logo.png" alt="KAIST"></div>
     <div class="edu-body">
       <div class="edu-head">
         <span class="edu-degree">B.S. in Mechanical Engineering and Electrical Engineering</span>
