@@ -243,7 +243,7 @@ My research interest includes anomalous sound detection, self-supervised learnin
   <div class="edu-item">
     <div class="edu-logo"><span class="pub-badge">KAERI</span></div>
     <div class="edu-body">
-      <div class="edu-degree">Deep learning-based intellectual fault diagnosis and prediction on nuclear reactor pressure system</div>
+      <div class="edu-degree">Intelligent fault diagnosis and prediction for NPP pressure boundary components using deep neural network</div>
       <div class="edu-row"><span>Korea Atomic Energy Research Institute</span><span>2020 – 2022</span></div>
     </div>
   </div>
