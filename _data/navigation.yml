@@ -25,8 +25,8 @@ main:
   - title: "Activities"
     url: "/#-activities"
 
-  - title: "Teaching"
-    url: "/#-teaching"
+  - title: "Teaching Assistant"
+    url: "/#-teaching-assistant"
 
   # Skills is shown at the bottom of the page without a menu tab.
   # Uncomment to add it to the menu.

@@ -161,11 +161,9 @@ My research interest includes anomalous sound detection, self-supervised learnin
       <div class="pub-title">Integrating mixup and ArcFace for enhanced anomalous sound detection</div>
       <div class="pub-authors" markdown="span">**Jihoon Choi**, Jung-Woo Choi</div>
       <div class="pub-venue">INTER-NOISE, 2024</div>
-      <!-- <div class="pub-links">
-        <a class="pub-btn" href="PDF_URL">PDF</a>
-        <a class="pub-btn" href="DOI_URL">DOI</a>
-        <a class="pub-btn" href="CODE_URL">Code</a>
-      </div> -->
+      <div class="pub-links">
+        <a class="pub-btn" href="https://doi.org/10.3397/IN_2024_3869" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> Paper</a>
+      </div>
     </div>
   </div>
 
@@ -175,11 +173,9 @@ My research interest includes anomalous sound detection, self-supervised learnin
       <div class="pub-title">Prediction-segmentation tasks for self-supervision of anomaly detection networks under noisy conditions</div>
       <div class="pub-authors" markdown="span">**Jihoon Choi**, Gyouk Chu, Jung-Woo Choi</div>
       <div class="pub-venue">INTER-NOISE, 2023</div>
-      <!-- <div class="pub-links">
-        <a class="pub-btn" href="PDF_URL">PDF</a>
-        <a class="pub-btn" href="DOI_URL">DOI</a>
-        <a class="pub-btn" href="CODE_URL">Code</a>
-      </div> -->
+      <div class="pub-links">
+        <a class="pub-btn" href="https://doi.org/10.3397/IN_2023_0331" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> Paper</a>
+      </div>
     </div>
   </div>
 
@@ -190,7 +186,7 @@ My research interest includes anomalous sound detection, self-supervised learnin
       <div class="pub-authors" markdown="span">Yusun Shul, Wonjun Yi, **Jihoon Choi**, Dong-Soo Kang, Jung-Woo Choi</div>
       <div class="pub-venue">Mechanical Systems and Signal Processing (MSSP), 2023</div>
       <div class="pub-links">
-        <a class="pub-btn" href="https://www.sciencedirect.com/science/article/pii/S0888327023000092" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> Paper</a>
+        <a class="pub-btn" href="https://doi.org/10.1016/j.ymssp.2023.110102" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> Paper</a>
       </div>
     </div>
   </div>
@@ -264,79 +260,62 @@ My research interest includes anomalous sound detection, self-supervised learnin
 
 
 # 🧿 Activities
-<!-- Grouped by type: the group name sits in the left column, its entries stack on the right.
+<!-- Grouped by type under a small text heading (<div class="sub-heading">).
      To add an activity: copy one <div class="act-entry"> ... </div> into the right group.
      The house icon links to a website; delete the <a class="edu-icon-link"> part if there is none. -->
-<div class="edu-list">
 
-  <div class="edu-item">
-    <div class="edu-logo"><span class="pub-badge">Organizing</span></div>
-    <div class="edu-body">
-      <div class="act-entry">
-        <div class="edu-degree">ICSV31 AI Challenge <a class="edu-icon-link" href="https://icsv31aichallenge.github.io/ICSV31-AI-Challenge" target="_blank" rel="noopener" aria-label="Website"><i class="fas fa-home"></i></a></div>
-        <div class="edu-row"><span>Anomalous Sound Detection Challenge for Drone Fault Diagnosis in Noisy Environments</span><span>2025</span></div>
-      </div>
-      <div class="act-entry">
-        <div class="edu-degree">1st KSNVE AI Challenge <a class="edu-icon-link" href="https://ksnve.notion.site/1st-KSNVE-2024-AI-Challenge-c60244cf31504144b85d73ad1b34e146" target="_blank" rel="noopener" aria-label="Website"><i class="fas fa-home"></i></a></div>
-        <div class="edu-row"><span>Anomaly Detection Challenge Using Speed Variable Bearing Vibration Dataset</span><span>2024</span></div>
-      </div>
-    </div>
+<div class="sub-heading">Organizing</div>
+<div class="act-list">
+  <div class="act-entry">
+    <div class="edu-degree">ICSV31 AI Challenge <a class="edu-icon-link" href="https://icsv31aichallenge.github.io/ICSV31-AI-Challenge" target="_blank" rel="noopener" aria-label="Website"><i class="fas fa-home"></i></a></div>
+    <div class="edu-row"><span>Anomalous Sound Detection Challenge for Drone Fault Diagnosis in Noisy Environments</span><span>2025</span></div>
   </div>
-
-  <div class="edu-item">
-    <div class="edu-logo"><span class="pub-badge">Reviewing</span></div>
-    <div class="edu-body">
-      <div class="act-entry">
-        <div class="edu-degree">Mechanical Systems and Signal Processing</div>
-        <div class="edu-row"><span>Journal reviewer</span><span>2023, 2026</span></div>
-      </div>
-      <div class="act-entry">
-        <div class="edu-degree">Neurocomputing</div>
-        <div class="edu-row"><span>Journal reviewer</span><span>2026</span></div>
-      </div>
-    </div>
+  <div class="act-entry">
+    <div class="edu-degree">1st KSNVE AI Challenge <a class="edu-icon-link" href="https://ksnve.notion.site/1st-KSNVE-2024-AI-Challenge-c60244cf31504144b85d73ad1b34e146" target="_blank" rel="noopener" aria-label="Website"><i class="fas fa-home"></i></a></div>
+    <div class="edu-row"><span>Anomaly Detection Challenge Using Speed Variable Bearing Vibration Dataset</span><span>2024</span></div>
   </div>
+</div>
 
-  <div class="edu-item">
-    <div class="edu-logo"><span class="pub-badge">Presentation</span></div>
-    <div class="edu-body">
-      <div class="act-entry">
-        <div class="edu-degree">The 13th Machine Learning and Big Data Course (Basic and Practical)</div>
-        <div class="edu-row"><span>Seongnam-KAIST Next Generation ICT Research Center, Seongnam, Korea</span><span>2023</span></div>
-      </div>
-      <div class="act-entry">
-        <div class="edu-degree">Artificial Intelligence Training Session</div>
-        <div class="edu-row"><span>The Korean Society for Noise and Vibration Engineering AI Innovation Committee, Seoul, Korea</span><span>2022</span></div>
-      </div>
-    </div>
+<div class="sub-heading">Reviewing</div>
+<div class="act-list">
+  <div class="act-entry">
+    <div class="edu-degree">Mechanical Systems and Signal Processing</div>
+    <div class="edu-row"><span>Journal reviewer</span><span>2023, 2026</span></div>
   </div>
+  <div class="act-entry">
+    <div class="edu-degree">Neurocomputing</div>
+    <div class="edu-row"><span>Journal reviewer</span><span>2026</span></div>
+  </div>
+</div>
 
+<div class="sub-heading">Presentation</div>
+<div class="act-list">
+  <div class="act-entry">
+    <div class="edu-degree">The 13th Machine Learning and Big Data Course (Basic and Practical)</div>
+    <div class="edu-row"><span>Seongnam-KAIST Next Generation ICT Research Center, Seongnam, Korea</span><span>2023</span></div>
+  </div>
+  <div class="act-entry">
+    <div class="edu-degree">Artificial Intelligence Training Session</div>
+    <div class="edu-row"><span>The Korean Society for Noise and Vibration Engineering AI Innovation Committee, Seoul, Korea</span><span>2022</span></div>
+  </div>
 </div>
 
 
 
-# 📚 Teaching
-<!-- Course code badge on the left; one <div class="edu-row"> per role (role | semesters).
-     To add a course: copy one <div class="edu-item"> ... </div> block. -->
-<div class="edu-list">
-
-  <div class="edu-item">
-    <div class="edu-logo"><span class="pub-badge">EE488</span></div>
-    <div class="edu-body">
-      <div class="edu-degree">Special Topics in Electrical Engineering – AI Convergence Capstone Design</div>
-      <div class="edu-row"><span>Head Teaching Assistant</span><span>Spring 2022, Spring 2023</span></div>
-    </div>
+# 📚 Teaching Assistant
+<!-- Same layout as Activities: course code + name as the title, then one
+     <div class="edu-row"> per role (role | semesters).
+     To add a course: copy one <div class="act-entry"> ... </div> block. -->
+<div class="act-list">
+  <div class="act-entry">
+    <div class="edu-degree">EE488 Special Topics in Electrical Engineering – AI Convergence Capstone Design</div>
+    <div class="edu-row"><span>Head Teaching Assistant</span><span>Spring 2022, Spring 2023</span></div>
   </div>
-
-  <div class="edu-item">
-    <div class="edu-logo"><span class="pub-badge">EE202</span></div>
-    <div class="edu-body">
-      <div class="edu-degree">Signals and Systems</div>
-      <div class="edu-row"><span>Head Teaching Assistant</span><span>Fall 2022</span></div>
-      <div class="edu-row"><span>Teaching Assistant</span><span>Spring 2022, Fall 2023, Winter 2023</span></div>
-    </div>
+  <div class="act-entry">
+    <div class="edu-degree">EE202 Signals and Systems</div>
+    <div class="edu-row"><span>Head Teaching Assistant</span><span>Fall 2022</span></div>
+    <div class="edu-row"><span>Teaching Assistant</span><span>Spring 2022, Fall 2023, Winter 2023</span></div>
   </div>
-
 </div>
 
 

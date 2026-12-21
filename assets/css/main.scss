@@ -320,7 +320,21 @@ h1:before, .anchor:before {
 }
 
 
-// Activities: several entries stacked inside one group (group name in the left column)
+// Small text heading inside a section (Activities groups)
+.sub-heading {
+    margin: 0 0 0.6em;
+    font-size: 0.8em;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #777;
+}
+
+// Activities: entries listed under each sub-heading
+.act-list {
+    margin-bottom: 1.6em;
+}
+
 .act-entry + .act-entry {
     margin-top: 0.9em;
 }
