@@ -169,6 +169,12 @@ h1:before, .anchor:before {
     font-weight: bold;
 }
 
+// A long title wraps beside the date; on narrow screens (< ~18em) the date drops below
+.edu-head .edu-degree {
+    flex: 1 1 18em;
+    min-width: 0;
+}
+
 .edu-date {
     font-weight: bold;
     white-space: nowrap;
@@ -273,5 +279,11 @@ h1:before, .anchor:before {
     .pub-badge-col {
         flex-basis: 72px;
         width: 72px;
+    }
+
+    // long names (e.g. "SM Instruments") wrap instead of being cut off
+    .pub-badge {
+        white-space: normal;
+        overflow-wrap: anywhere;
     }
 }

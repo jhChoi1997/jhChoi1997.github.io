@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. student in [Smart Sound Lab](https://sound.kaist.ac.kr/) at KAIST, advised by [Prof. Jung-Woo Choi](https://sound.kaist.ac.kr/members/professor). 
+I am a Ph.D. student in [Smart Sound Lab](https://sound.kaist.ac.kr/) at KAIST, advised by Prof. [Jung-Woo Choi](https://sound.kaist.ac.kr/members/professor). 
 
 I received my B.S. in Mechanical Engineering and Electrical Engineering (double major) from KAIST, and my M.S. in Electrical Engineering from KAIST. I will receive my Ph.D. in Electrical Engineering from KAIST in February 2027. 
 During my Ph.D., I was a Research Scientist Intern at Meta Reality Labs. 
@@ -101,8 +101,8 @@ My research interest includes anomalous sound detection, self-supervised learnin
         <span class="edu-degree">Research Scientist Intern</span>
         <span class="edu-date">Sep 2024 – Dec 2024</span>
       </div>
-      <div class="edu-school">Meta Reality Labs, WA, United States</div>
-      <!-- <div class="edu-detail" markdown="span">Team / project / mentor</div> -->
+      <div class="edu-school">Meta Reality Labs, Redmond, WA, United States</div>
+      <div class="edu-detail" markdown="span">Advisor: [Buye Xu](https://scholar.google.com/citations?user=EmGf8k0AAAAJ)</div>
     </div>
   </div>
 
@@ -144,6 +144,18 @@ My research interest includes anomalous sound detection, self-supervised learnin
 
 
   <div class="pub-item">
+    <div class="pub-badge-col"><span class="pub-badge">ICSV</span></div>
+    <div class="pub-body">
+      <div class="pub-title">Description on 2025 ICSV AI Challenge: Anomalous drone detection from sounds recorded in noisy environments</div>
+      <div class="pub-authors" markdown="span">Seojin Park, **Jihoon Choi**, Jung-Woo Choi</div>
+      <div class="pub-venue">31st International Congress on Sound and Vibration (ICSV), 2025</div>
+      <div class="pub-links">
+        <a class="pub-btn" href="https://www.scopus.com/pages/publications/105044591712" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> Scopus</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="pub-item">
     <div class="pub-badge-col"><span class="pub-badge">INTER-NOISE</span></div>
     <div class="pub-body">
       <div class="pub-title">Integrating mixup and ArcFace for enhanced anomalous sound detection</div>
@@ -177,11 +189,9 @@ My research interest includes anomalous sound detection, self-supervised learnin
       <div class="pub-title">Noise-based self-supervised anomaly detection in washing machines using a deep neural network with operational information</div>
       <div class="pub-authors" markdown="span">Yusun Shul, Wonjun Yi, **Jihoon Choi**, Dong-Soo Kang, Jung-Woo Choi</div>
       <div class="pub-venue">Mechanical Systems and Signal Processing (MSSP), 2023</div>
-      <!-- <div class="pub-links">
-        <a class="pub-btn" href="PDF_URL">PDF</a>
-        <a class="pub-btn" href="DOI_URL">DOI</a>
-        <a class="pub-btn" href="CODE_URL">Code</a>
-      </div> -->
+      <div class="pub-links">
+        <a class="pub-btn" href="https://www.sciencedirect.com/science/article/pii/S0888327023000092" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> Paper</a>
+      </div>
     </div>
   </div>
 
@@ -204,11 +214,56 @@ My research interest includes anomalous sound detection, self-supervised learnin
 
 
 # 🚀 Projects
-<!-- Template example (hidden):
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
--->
+<!-- Same layout as Education/Experience (.edu-* in main.scss), with an organization
+     badge (same style as the Publications venue badge) instead of a logo.
+     To add a project: copy one <div class="edu-item"> ... </div> block (newest first). -->
+<div class="edu-list">
+
+  <div class="edu-item">
+    <div class="edu-logo"><span class="pub-badge">SM Instruments</span></div>
+    <div class="edu-body">
+      <div class="edu-head">
+        <span class="edu-degree">Development of SoC and Ultrasound-Based AI High-Speed Gas Leak Detection Technology for Preventing Gas Explosions and Human Casualties</span>
+        <span class="edu-date">2025 – present</span>
+      </div>
+      <div class="edu-school">SM Instruments</div>
+    </div>
+  </div>
+
+  <div class="edu-item">
+    <div class="edu-logo"><span class="pub-badge">Samsung</span></div>
+    <div class="edu-body">
+      <div class="edu-head">
+        <span class="edu-degree">Development of active abnormality diagnosis AI technology</span>
+        <span class="edu-date">2023 – 2024</span>
+      </div>
+      <div class="edu-school">Samsung Electronics</div>
+    </div>
+  </div>
+
+  <div class="edu-item">
+    <div class="edu-logo"><span class="pub-badge">LG</span></div>
+    <div class="edu-body">
+      <div class="edu-head">
+        <span class="edu-degree">Noise-based anomaly detection in washing machines</span>
+        <span class="edu-date">2021 – 2023</span>
+      </div>
+      <div class="edu-school">LG Electronics</div>
+    </div>
+  </div>
+
+  <div class="edu-item">
+    <div class="edu-logo"><span class="pub-badge">KAERI</span></div>
+    <div class="edu-body">
+      <div class="edu-head">
+        <span class="edu-degree">Deep learning-based intellectual fault diagnosis and prediction on nuclear reactor pressure system</span>
+        <span class="edu-date">2020 – 2022</span>
+      </div>
+      <div class="edu-school">Korea Atomic Energy Research Institute</div>
+    </div>
+  </div>
+
+</div>
 
 
 
