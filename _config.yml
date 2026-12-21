@@ -28,6 +28,7 @@ author:
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=wWS6p3gAAAAJ"
+  cv               : "files/Jihoon_Choi_CV.pdf"  # sidebar CV link; overwrite the PDF to update
   email            : "chyg781@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :

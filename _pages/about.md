@@ -55,7 +55,7 @@ My research interest includes anomalous sound detection, self-supervised learnin
         <span class="edu-date">Mar 2022 – Feb 2027 (expected)</span>
       </div>
       <div class="edu-school">KAIST, Daejeon, Korea</div>
-      <div class="edu-detail" markdown="span">Advisor: Prof. Jung-Woo Choi</div>
+      <div class="edu-detail" markdown="span">Advisor: Prof. [Jung-Woo Choi](https://sound.kaist.ac.kr/members/professor)</div>
     </div>
   </div>
 
@@ -67,7 +67,7 @@ My research interest includes anomalous sound detection, self-supervised learnin
         <span class="edu-date">Mar 2020 – Feb 2022</span>
       </div>
       <div class="edu-school">KAIST, Daejeon, Korea</div>
-      <div class="edu-detail" markdown="span">Advisor: Prof. Jung-Woo Choi</div>
+      <div class="edu-detail" markdown="span">Advisor: Prof. [Jung-Woo Choi](https://sound.kaist.ac.kr/members/professor)</div>
     </div>
   </div>
 
@@ -334,7 +334,7 @@ My research interest includes anomalous sound detection, self-supervised learnin
      To add a category: copy one <tr> ... </tr> row. -->
 <table class="news-table">
   <tr><th>Programming</th><td>Python, C, C++, MATLAB</td></tr>
-  <tr><th>Frameworks</th><td>PyTorch</td></tr>
+  <tr><th>Frameworks</th><td>PyTorch, TensorFlow</td></tr>
   <tr><th>Tools</th><td>Docker</td></tr>
   <tr><th>Languages</th><td>Korean (Native), English (Fluent)</td></tr>
   <tr><th>Hobbies</th><td>Badminton, Running, Guitar, Video games</td></tr>

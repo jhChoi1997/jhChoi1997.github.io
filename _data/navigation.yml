@@ -28,7 +28,7 @@ main:
   - title: "Teaching Assistant"
     url: "/#-teaching-assistant"
 
-  # Skills is shown at the bottom of the page without a menu tab.
-  # Uncomment to add it to the menu.
-  # - title: "Skills & Hobbies"
-  #   url: "/#-skills--hobbies"
+  # Skills & Hobbies is the last section of the page.
+  # Comment these two lines out to hide its menu tab.
+  - title: "Skills & Hobbies"
+    url: "/#-skills--hobbies"
