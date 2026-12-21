@@ -287,3 +287,39 @@ h1:before, .anchor:before {
         overflow-wrap: anywhere;
     }
 }
+
+
+// Small icon link after a title (e.g. the house icon linking to a challenge website)
+.edu-degree a.edu-icon-link {
+    margin-left: 0.2em;
+    font-size: 0.85em;
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+        color: #0d47a1;
+        text-decoration: none;
+    }
+}
+
+
+// Teaching: one row per role — role on the left, semesters on the right
+.edu-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    column-gap: 1em;
+    font-size: 0.9em;
+    color: #555;
+
+    span:last-child {
+        margin-left: auto;
+        text-align: right;
+    }
+}
+
+
+// Activities: several entries stacked inside one group (group name in the left column)
+.act-entry + .act-entry {
+    margin-top: 0.9em;
+}

@@ -267,18 +267,107 @@ My research interest includes anomalous sound detection, self-supervised learnin
 
 
 
+<!-- Awards: hidden for now. To show it, remove these comment marks and
+     uncomment the "Awards" item in _data/navigation.yml.
 # 🏆 Awards
-<!-- - *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. -->
+- *2021.10* Award name, Organization
+-->
 
 
 
 # 🧿 Activities
-<!-- - *2025*, Reviewer, ICASSP -->
+<!-- Grouped by type: the group name sits in the left column, its entries stack on the right.
+     To add an activity: copy one <div class="act-entry"> ... </div> into the right group.
+     The house icon links to a website; delete the <a class="edu-icon-link"> part if there is none. -->
+<div class="edu-list">
+
+  <div class="edu-item">
+    <div class="edu-logo"><span class="pub-badge">Organizing</span></div>
+    <div class="edu-body">
+      <div class="act-entry">
+        <div class="edu-head">
+          <span class="edu-degree">ICSV31 AI Challenge <a class="edu-icon-link" href="https://icsv31aichallenge.github.io/ICSV31-AI-Challenge" target="_blank" rel="noopener" aria-label="Website"><i class="fas fa-home"></i></a></span>
+          <span class="edu-date">2025</span>
+        </div>
+        <div class="edu-school">Anomalous Sound Detection Challenge for Drone Fault Diagnosis in Noisy Environments</div>
+      </div>
+      <div class="act-entry">
+        <div class="edu-head">
+          <span class="edu-degree">1st KSNVE AI Challenge <a class="edu-icon-link" href="https://ksnve.notion.site/1st-KSNVE-2024-AI-Challenge-c60244cf31504144b85d73ad1b34e146" target="_blank" rel="noopener" aria-label="Website"><i class="fas fa-home"></i></a></span>
+          <span class="edu-date">2024</span>
+        </div>
+        <div class="edu-school">Anomaly Detection Challenge Using Speed Variable Bearing Vibration Dataset</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="edu-item">
+    <div class="edu-logo"><span class="pub-badge">Reviewing</span></div>
+    <div class="edu-body">
+      <div class="act-entry">
+        <div class="edu-head">
+          <span class="edu-degree">Mechanical Systems and Signal Processing</span>
+          <span class="edu-date">2023, 2026</span>
+        </div>
+        <div class="edu-school">Journal reviewer</div>
+      </div>
+      <div class="act-entry">
+        <div class="edu-head">
+          <span class="edu-degree">Neurocomputing</span>
+          <span class="edu-date">2026</span>
+        </div>
+        <div class="edu-school">Journal reviewer</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="edu-item">
+    <div class="edu-logo"><span class="pub-badge">Presentation</span></div>
+    <div class="edu-body">
+      <div class="act-entry">
+        <div class="edu-head">
+          <span class="edu-degree">The 13th Machine Learning and Big Data Course (Basic and Practical)</span>
+          <span class="edu-date">Jun 2023</span>
+        </div>
+        <div class="edu-school">Seongnam-KAIST Next Generation ICT Research Center, Seongnam, Korea</div>
+      </div>
+      <div class="act-entry">
+        <div class="edu-head">
+          <span class="edu-degree">Artificial Intelligence Training Session</span>
+          <span class="edu-date">Aug 2022</span>
+        </div>
+        <div class="edu-school">The Korean Society for Noise and Vibration Engineering AI Innovation Committee, Seoul, Korea</div>
+      </div>
+    </div>
+  </div>
+
+</div>
 
 
 
 # 📚 Teaching
-<!-- - *2023 Spring*, Teaching Assistant, EE000 Course Name, KAIST -->
+<!-- Course code badge on the left; one <div class="edu-row"> per role (role | semesters).
+     To add a course: copy one <div class="edu-item"> ... </div> block. -->
+<div class="edu-list">
+
+  <div class="edu-item">
+    <div class="edu-logo"><span class="pub-badge">EE488</span></div>
+    <div class="edu-body">
+      <div class="edu-degree">Special Topics in Electrical Engineering – AI Convergence Capstone Design</div>
+      <div class="edu-row"><span>Head Teaching Assistant</span><span>Spring 2022, Spring 2023</span></div>
+    </div>
+  </div>
+
+  <div class="edu-item">
+    <div class="edu-logo"><span class="pub-badge">EE202</span></div>
+    <div class="edu-body">
+      <div class="edu-degree">Signals and Systems</div>
+      <div class="edu-row"><span>Head Teaching Assistant</span><span>Fall 2022</span></div>
+      <div class="edu-row"><span>Teaching Assistant</span><span>Spring 2022, Fall 2023, Winter 2023</span></div>
+    </div>
+  </div>
+
+</div>
 
 
 

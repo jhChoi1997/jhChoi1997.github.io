@@ -18,8 +18,9 @@ main:
   - title: "Projects"
     url: "/#-projects"
 
-  - title: "Awards"
-    url: "/#-awards"
+  # Awards: hidden until there is something to list (uncomment with the section in about.md)
+  # - title: "Awards"
+  #   url: "/#-awards"
 
   - title: "Activities"
     url: "/#-activities"
