@@ -30,5 +30,5 @@ main:
 
   # Skills is shown at the bottom of the page without a menu tab.
   # Uncomment to add it to the menu.
-  # - title: "Skills"
-  #   url: "/#-skills"
+  # - title: "Skills & Hobbies"
+  #   url: "/#-skills--hobbies"

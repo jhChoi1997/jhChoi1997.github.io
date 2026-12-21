@@ -162,6 +162,7 @@ My research interest includes anomalous sound detection, self-supervised learnin
       <div class="pub-authors" markdown="span">**Jihoon Choi**, Jung-Woo Choi</div>
       <div class="pub-venue">INTER-NOISE, 2024</div>
       <div class="pub-links">
+        <a class="pub-btn" href="files/choi2024internoise.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
         <a class="pub-btn" href="https://doi.org/10.3397/IN_2024_3869" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> Paper</a>
       </div>
     </div>
@@ -174,6 +175,7 @@ My research interest includes anomalous sound detection, self-supervised learnin
       <div class="pub-authors" markdown="span">**Jihoon Choi**, Gyouk Chu, Jung-Woo Choi</div>
       <div class="pub-venue">INTER-NOISE, 2023</div>
       <div class="pub-links">
+        <a class="pub-btn" href="files/choi2023internoise.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
         <a class="pub-btn" href="https://doi.org/10.3397/IN_2023_0331" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> Paper</a>
       </div>
     </div>
@@ -194,14 +196,13 @@ My research interest includes anomalous sound detection, self-supervised learnin
   <div class="pub-item">
     <div class="pub-badge-col"><span class="pub-badge">ICA</span></div>
     <div class="pub-body">
-      <div class="pub-title">Multi-task learning for acoustic anomaly detection of machine sounds</div>
+      <div class="pub-title">Multitask learning for acoustic anomaly detection of machine sounds</div>
       <div class="pub-authors" markdown="span">**Jihoon Choi**, Jung-Woo Choi</div>
       <div class="pub-venue">24th International Congress on Acoustics (ICA), 2022</div>
-      <!-- <div class="pub-links">
-        <a class="pub-btn" href="PDF_URL">PDF</a>
-        <a class="pub-btn" href="DOI_URL">DOI</a>
-        <a class="pub-btn" href="CODE_URL">Code</a>
-      </div> -->
+      <div class="pub-links">
+        <a class="pub-btn" href="files/choi2022ica.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+        <a class="pub-btn" href="https://www.scopus.com/pages/publications/85192557615" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> Scopus</a>
+      </div>
     </div>
   </div>
 
@@ -320,8 +321,16 @@ My research interest includes anomalous sound detection, self-supervised learnin
 
 
 
-# 🛠 Skills
-<!-- - **Programming**: Python, PyTorch, MATLAB -->
+# 🛠 Skills & Hobbies
+<!-- Same table style as News: category on the left, items on the right.
+     To add a category: copy one <tr> ... </tr> row. -->
+<table class="news-table">
+  <tr><th>Programming</th><td>Python, C, C++, MATLAB</td></tr>
+  <tr><th>Frameworks</th><td>PyTorch</td></tr>
+  <tr><th>Tools</th><td>Docker</td></tr>
+  <tr><th>Languages</th><td>Korean (Native), English (Fluent)</td></tr>
+  <tr><th>Hobbies</th><td>Badminton, Running, Guitar</td></tr>
+</table>
 
 
 <!-- # 💬 Invited Talks -->
