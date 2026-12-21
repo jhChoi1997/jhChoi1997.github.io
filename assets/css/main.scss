@@ -320,21 +320,29 @@ h1:before, .anchor:before {
 }
 
 
-// Small text heading inside a section (Activities groups)
+// Bold heading inside a section (Activities groups)
 .sub-heading {
-    margin: 0 0 0.6em;
-    font-size: 0.8em;
+    margin: 0 0 0.5em;
+    font-size: 1.05em; // a step above the (also bold) entry titles
     font-weight: bold;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: #777;
+    color: #222;
 }
 
-// Activities: entries listed under each sub-heading
+// Entry list (Activities, Teaching Assistant); indented only under a sub-heading
 .act-list {
     margin-bottom: 1.6em;
 }
 
+.sub-heading + .act-list {
+    padding-left: 1.5em;
+}
+
 .act-entry + .act-entry {
     margin-top: 0.9em;
+}
+
+
+// More space between the main sections (News, Education, ...)
+.page__content h1 {
+    margin-top: 2.2em;
 }
