@@ -309,13 +309,21 @@ My research interest includes anomalous sound detection, self-supervised learnin
      To add a course: copy one <div class="act-entry"> ... </div> block. -->
 <div class="act-list">
   <div class="act-entry">
-    <div class="edu-degree">EE488 Special Topics in Electrical Engineering – AI Convergence Capstone Design</div>
+    <div class="edu-degree">Pre-Semiconductor Research Program (Pre-SRP)</div>
+    <div class="edu-row"><span>Teaching Assistant</span><span>Summer 2023, Winter 2023</span></div>
+  </div>
+  <div class="act-entry">
+    <div class="edu-degree">[EE488] Special Topics in Electrical Engineering – AI Convergence Capstone Design</div>
     <div class="edu-row"><span>Head Teaching Assistant</span><span>Spring 2022, Spring 2023</span></div>
   </div>
   <div class="act-entry">
-    <div class="edu-degree">EE202 Signals and Systems</div>
+    <div class="edu-degree">[EE202] Signals and Systems</div>
     <div class="edu-row"><span>Head Teaching Assistant</span><span>Fall 2022</span></div>
     <div class="edu-row"><span>Teaching Assistant</span><span>Spring 2022, Fall 2023, Winter 2023</span></div>
+  </div>
+  <div class="act-entry">
+    <div class="edu-degree">[EE495] Individual Study</div>
+    <div class="edu-row"><span>Teaching Assistant</span><span>Winter 2020, Winter 2022</span></div>
   </div>
 </div>
 
@@ -329,7 +337,7 @@ My research interest includes anomalous sound detection, self-supervised learnin
   <tr><th>Frameworks</th><td>PyTorch</td></tr>
   <tr><th>Tools</th><td>Docker</td></tr>
   <tr><th>Languages</th><td>Korean (Native), English (Fluent)</td></tr>
-  <tr><th>Hobbies</th><td>Badminton, Running, Guitar</td></tr>
+  <tr><th>Hobbies</th><td>Badminton, Running, Guitar, Video games</td></tr>
 </table>
 
 
