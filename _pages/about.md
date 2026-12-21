@@ -136,7 +136,7 @@ My research interest includes anomalous sound detection, self-supervised learnin
       <div class="pub-authors" markdown="span">**Jihoon Choi**, Jung-Woo Choi</div>
       <div class="pub-venue">submitted to ICASSP, 2027</div>
       <div class="pub-links">
-        <a class="pub-btn" href="https://arxiv.org/pdf/2610.31434" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i> arXiv</a>
+        <a class="pub-btn" href="https://arxiv.org/abs/2610.31434" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i> arXiv</a>
         <a class="pub-btn" href="https://github.com/kaistss/PerMix" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
       </div>
     </div>
@@ -222,44 +222,32 @@ My research interest includes anomalous sound detection, self-supervised learnin
   <div class="edu-item">
     <div class="edu-logo"><span class="pub-badge">SM Instruments</span></div>
     <div class="edu-body">
-      <div class="edu-head">
-        <span class="edu-degree">Development of SoC and Ultrasound-Based AI High-Speed Gas Leak Detection Technology for Preventing Gas Explosions and Human Casualties</span>
-        <span class="edu-date">2025 – present</span>
-      </div>
-      <div class="edu-school">SM Instruments</div>
+      <div class="edu-degree">Development of SoC and Ultrasound-Based AI High-Speed Gas Leak Detection Technology for Preventing Gas Explosions and Human Casualties</div>
+      <div class="edu-row"><span>SM Instruments</span><span>2025 – 2027</span></div>
     </div>
   </div>
 
   <div class="edu-item">
-    <div class="edu-logo"><span class="pub-badge">Samsung</span></div>
+    <div class="edu-logo"><span class="pub-badge">Samsung Electronics</span></div>
     <div class="edu-body">
-      <div class="edu-head">
-        <span class="edu-degree">Development of active abnormality diagnosis AI technology</span>
-        <span class="edu-date">2023 – 2024</span>
-      </div>
-      <div class="edu-school">Samsung Electronics</div>
+      <div class="edu-degree">Development of active abnormality diagnosis AI technology</div>
+      <div class="edu-row"><span>Samsung Electronics</span><span>2023 – 2024</span></div>
     </div>
   </div>
 
   <div class="edu-item">
-    <div class="edu-logo"><span class="pub-badge">LG</span></div>
+    <div class="edu-logo"><span class="pub-badge">LG Electronics</span></div>
     <div class="edu-body">
-      <div class="edu-head">
-        <span class="edu-degree">Noise-based anomaly detection in washing machines</span>
-        <span class="edu-date">2021 – 2023</span>
-      </div>
-      <div class="edu-school">LG Electronics</div>
+      <div class="edu-degree">Noise-based anomaly detection in washing machines</div>
+      <div class="edu-row"><span>LG Electronics</span><span>2021 – 2023</span></div>
     </div>
   </div>
 
   <div class="edu-item">
     <div class="edu-logo"><span class="pub-badge">KAERI</span></div>
     <div class="edu-body">
-      <div class="edu-head">
-        <span class="edu-degree">Deep learning-based intellectual fault diagnosis and prediction on nuclear reactor pressure system</span>
-        <span class="edu-date">2020 – 2022</span>
-      </div>
-      <div class="edu-school">Korea Atomic Energy Research Institute</div>
+      <div class="edu-degree">Deep learning-based intellectual fault diagnosis and prediction on nuclear reactor pressure system</div>
+      <div class="edu-row"><span>Korea Atomic Energy Research Institute</span><span>2020 – 2022</span></div>
     </div>
   </div>
 
@@ -285,18 +273,12 @@ My research interest includes anomalous sound detection, self-supervised learnin
     <div class="edu-logo"><span class="pub-badge">Organizing</span></div>
     <div class="edu-body">
       <div class="act-entry">
-        <div class="edu-head">
-          <span class="edu-degree">ICSV31 AI Challenge <a class="edu-icon-link" href="https://icsv31aichallenge.github.io/ICSV31-AI-Challenge" target="_blank" rel="noopener" aria-label="Website"><i class="fas fa-home"></i></a></span>
-          <span class="edu-date">2025</span>
-        </div>
-        <div class="edu-school">Anomalous Sound Detection Challenge for Drone Fault Diagnosis in Noisy Environments</div>
+        <div class="edu-degree">ICSV31 AI Challenge <a class="edu-icon-link" href="https://icsv31aichallenge.github.io/ICSV31-AI-Challenge" target="_blank" rel="noopener" aria-label="Website"><i class="fas fa-home"></i></a></div>
+        <div class="edu-row"><span>Anomalous Sound Detection Challenge for Drone Fault Diagnosis in Noisy Environments</span><span>2025</span></div>
       </div>
       <div class="act-entry">
-        <div class="edu-head">
-          <span class="edu-degree">1st KSNVE AI Challenge <a class="edu-icon-link" href="https://ksnve.notion.site/1st-KSNVE-2024-AI-Challenge-c60244cf31504144b85d73ad1b34e146" target="_blank" rel="noopener" aria-label="Website"><i class="fas fa-home"></i></a></span>
-          <span class="edu-date">2024</span>
-        </div>
-        <div class="edu-school">Anomaly Detection Challenge Using Speed Variable Bearing Vibration Dataset</div>
+        <div class="edu-degree">1st KSNVE AI Challenge <a class="edu-icon-link" href="https://ksnve.notion.site/1st-KSNVE-2024-AI-Challenge-c60244cf31504144b85d73ad1b34e146" target="_blank" rel="noopener" aria-label="Website"><i class="fas fa-home"></i></a></div>
+        <div class="edu-row"><span>Anomaly Detection Challenge Using Speed Variable Bearing Vibration Dataset</span><span>2024</span></div>
       </div>
     </div>
   </div>
@@ -305,18 +287,12 @@ My research interest includes anomalous sound detection, self-supervised learnin
     <div class="edu-logo"><span class="pub-badge">Reviewing</span></div>
     <div class="edu-body">
       <div class="act-entry">
-        <div class="edu-head">
-          <span class="edu-degree">Mechanical Systems and Signal Processing</span>
-          <span class="edu-date">2023, 2026</span>
-        </div>
-        <div class="edu-school">Journal reviewer</div>
+        <div class="edu-degree">Mechanical Systems and Signal Processing</div>
+        <div class="edu-row"><span>Journal reviewer</span><span>2023, 2026</span></div>
       </div>
       <div class="act-entry">
-        <div class="edu-head">
-          <span class="edu-degree">Neurocomputing</span>
-          <span class="edu-date">2026</span>
-        </div>
-        <div class="edu-school">Journal reviewer</div>
+        <div class="edu-degree">Neurocomputing</div>
+        <div class="edu-row"><span>Journal reviewer</span><span>2026</span></div>
       </div>
     </div>
   </div>
@@ -325,18 +301,12 @@ My research interest includes anomalous sound detection, self-supervised learnin
     <div class="edu-logo"><span class="pub-badge">Presentation</span></div>
     <div class="edu-body">
       <div class="act-entry">
-        <div class="edu-head">
-          <span class="edu-degree">The 13th Machine Learning and Big Data Course (Basic and Practical)</span>
-          <span class="edu-date">Jun 2023</span>
-        </div>
-        <div class="edu-school">Seongnam-KAIST Next Generation ICT Research Center, Seongnam, Korea</div>
+        <div class="edu-degree">The 13th Machine Learning and Big Data Course (Basic and Practical)</div>
+        <div class="edu-row"><span>Seongnam-KAIST Next Generation ICT Research Center, Seongnam, Korea</span><span>2023</span></div>
       </div>
       <div class="act-entry">
-        <div class="edu-head">
-          <span class="edu-degree">Artificial Intelligence Training Session</span>
-          <span class="edu-date">Aug 2022</span>
-        </div>
-        <div class="edu-school">The Korean Society for Noise and Vibration Engineering AI Innovation Committee, Seoul, Korea</div>
+        <div class="edu-degree">Artificial Intelligence Training Session</div>
+        <div class="edu-row"><span>The Korean Society for Noise and Vibration Engineering AI Innovation Committee, Seoul, Korea</span><span>2022</span></div>
       </div>
     </div>
   </div>

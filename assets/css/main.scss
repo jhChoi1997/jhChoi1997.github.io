@@ -223,9 +223,10 @@ h1:before, .anchor:before {
     font-size: 0.72em;
     font-weight: bold;
     letter-spacing: 0.02em;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    // long names (e.g. "Samsung Electronics") wrap onto a second line instead of being cut off
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.3;
 }
 
 .pub-body {
@@ -280,12 +281,6 @@ h1:before, .anchor:before {
         flex-basis: 72px;
         width: 72px;
     }
-
-    // long names (e.g. "SM Instruments") wrap instead of being cut off
-    .pub-badge {
-        white-space: normal;
-        overflow-wrap: anywhere;
-    }
 }
 
 
@@ -303,7 +298,8 @@ h1:before, .anchor:before {
 }
 
 
-// Teaching: one row per role — role on the left, semesters on the right
+// Grey line under a title (Projects, Activities, Teaching): text on the left, date on the right.
+// Long text wraps beside the date; on narrow screens the date drops below.
 .edu-row {
     display: flex;
     flex-wrap: wrap;
@@ -311,6 +307,11 @@ h1:before, .anchor:before {
     column-gap: 1em;
     font-size: 0.9em;
     color: #555;
+
+    span:first-child {
+        flex: 1 1 16em;
+        min-width: 0;
+    }
 
     span:last-child {
         margin-left: auto;
