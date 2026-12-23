@@ -75,10 +75,9 @@ My research interest includes anomalous sound detection, self-supervised learnin
     <div class="edu-logo"><img src="images/KAIST_logo.png" alt="KAIST"></div>
     <div class="edu-body">
       <div class="edu-head">
-        <span class="edu-degree">B.S. in Mechanical Engineering</span>
+        <span class="edu-degree">B.S. in Mechanical Engineering<br>B.S. in Electrical Engineering</span>
         <span class="edu-date">Mar 2015 – Feb 2020</span>
       </div>
-      <div class="edu-degree">B.S. in Electrical Engineering</div>
       <div class="edu-school">KAIST, Daejeon, Korea</div>
       <div class="edu-detail" markdown="span">Double Major</div>
     </div>
